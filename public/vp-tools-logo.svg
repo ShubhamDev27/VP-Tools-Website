@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 114" fill="none" role="img" aria-label="VP Tools — Quality Speed Confidence">
+  <!-- Stylized VP geometric cutting-tool mark -->
+  <path d="M12 18H36L52 68L68 18H90L62 96H40L12 18Z" fill="#1e73be"/>
+  <path d="M62 18H104C120 18 130 28 130 43C130 58 120 68 104 68H80L72 50H101C107 50 111 47 111 43C111 39 107 36 101 36H74L62 18Z" fill="#263746"/>
+  <path d="M55 75H98L90 96H48L55 75Z" fill="#569ffc"/>
+
+  <!-- Blue rectangular VP TOOLS badge -->
+  <rect x="138" y="18" width="170" height="50" rx="3" fill="#1e73be"/>
+  <text x="223" y="52" text-anchor="middle" fill="#ffffff" font-family="Raleway, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="1.5">VP TOOLS</text>
+
+  <!-- Subtitle: QUALITY · SPEED · CONFIDENCE -->
+  <text x="223" y="90" text-anchor="middle" fill="#263746" font-family="DM Sans, Arial, sans-serif" font-size="11.2" font-weight="700" letter-spacing="1.45">QUALITY · SPEED · CONFIDENCE</text>
+</svg>
